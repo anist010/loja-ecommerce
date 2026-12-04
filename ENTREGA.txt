@@ -2,7 +2,7 @@ ALUNO: Ana Clara Cardoso Ramos
 PROJETO: Plataforma de E-commerce e Gestão de Pedidos
 
 URL DA APLICAÇÃO PUBLICADA:
-https://...
+https://loja-ecommerce-virid-two.vercel.app
 
 REPOSITÓRIO GITHUB:
 https://github.com/anist010/loja-ecommerce
